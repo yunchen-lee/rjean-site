@@ -65,7 +65,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/5-in-5-folding" class="project" style="--image: url('/images/projects/5-in-5-folding/cover.png');" data-title="5 in 5: Folding" data-subTitle="Folding X Rapid Prototyping" data-astro-prefetch aria-label="5 in 5: Folding" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/noticing-matters" class="project" style="--image: url('/images/projects/noticing-matters/cover.png');" data-title="Noticing Matters" data-subTitle="An interactive manifesto about learning to notice." data-astro-prefetch aria-label="Noticing Matters" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -110,7 +110,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/stranger-viewfinder" class="project" style="--image: url('/images/projects/stranger-viewfinder/cover.jpg');" data-title="Stranger Viewfinder" data-subTitle="Affordance X Stranger Interaction" data-astro-prefetch aria-label="Stranger Viewfinder" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/5-in-5-folding" class="project" style="--image: url('/images/projects/5-in-5-folding/cover.png');" data-title="5 in 5: Folding" data-subTitle="Five projects in five days, all about folding." data-astro-prefetch aria-label="5 in 5: Folding" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -155,7 +155,52 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/generative-tonal-art" class="project" style="--image: url('/images/projects/generative-tonal-art/cover.webp');" data-title="Generative Tonal Art" data-subTitle="NPR x Generative Art" data-astro-prefetch aria-label="Generative Tonal Art" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/stranger-viewfinder" class="project" style="--image: url('/images/projects/stranger-viewfinder/cover.jpg');" data-title="Stranger Viewfinder" data-subTitle="Two binoculars that let strangers interact without instructions." data-astro-prefetch aria-label="Stranger Viewfinder" data-astro-cid-mspuyifq></a>  <!-- ---
+// ProjectCard.astro
+import type { CollectionEntry } from "astro:content";
+
+type Props = {
+  project: CollectionEntry<"projects">;
+};
+
+const { project } = Astro.props;
+
+// 盡量帶上寬高，幫助瀏覽器計算布局，降低 CLS（若沒有也可拿掉）
+const cover = project.data.cover;
+// const w = cover?.width;
+// const h = cover?.height;
+---
+
+<a
+  href={`/projects/${project.id}`}
+  class="project"
+  data-title={project.data.title}
+  data-subTitle={project.data.subTitle}
+  data-astro-prefetch
+  aria-label={project.data.title}
+>
+  <img
+    src={project.data.cover.src}
+    alt={project.data.title}
+    loading="lazy"
+    decoding="async"
+    class="thumb"
+  />
+</a>
+
+<style>
+  .project {
+    display: block;
+  }
+  .thumb {
+    display: block;
+    width: 100%;
+    /* 與原本 aspect-ratio: 1 一致（正方形格） */
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 50% 0%;
+  }
+</style> --><a href="/projects/generative-tonal-art" class="project" style="--image: url('/images/projects/generative-tonal-art/cover.webp');" data-title="Generative Tonal Art" data-subTitle="A workflow for creating custom generative styles for 3D rendering." data-astro-prefetch aria-label="Generative Tonal Art" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -245,7 +290,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/echoes-of-growth" class="project" style="--image: url('/images/projects/echoes-of-growth/cover.webp');" data-title="Echoes of Growth" data-subTitle="P5js X Large Scale Projection" data-astro-prefetch aria-label="Echoes of Growth" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/echoes-of-growth" class="project" style="--image: url('/images/projects/echoes-of-growth/cover.webp');" data-title="Echoes of Growth" data-subTitle="Generative tree rings that grow and change with time." data-astro-prefetch aria-label="Echoes of Growth" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -290,7 +335,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/air-flora-specimen" class="project" style="--image: url('/images/projects/air-flora-specimen/cover.webp');" data-title="Air Flora Specimen" data-subTitle="Epoxy X Inflatable Structure" data-astro-prefetch aria-label="Air Flora Specimen" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/air-flora-specimen" class="project" style="--image: url('/images/projects/air-flora-specimen/cover.webp');" data-title="Air Flora Specimen" data-subTitle="Preserving miniature inflatable sculptures inside clear resin." data-astro-prefetch aria-label="Air Flora Specimen" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -335,7 +380,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/inflatable-creatures" class="project" style="--image: url('/images/projects/inflatable-creatures/cover.webp');" data-title="Inflatable Creatures" data-subTitle="Inflatable Structure X Parametric Design" data-astro-prefetch aria-label="Inflatable Creatures" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/inflatable-creatures" class="project" style="--image: url('/images/projects/inflatable-creatures/cover.webp');" data-title="Inflatable Creatures" data-subTitle="Turning flat TPU patterns into three-dimensional creatures." data-astro-prefetch aria-label="Inflatable Creatures" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -380,7 +425,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/aeriflutter" class="project" style="--image: url('/images/projects/aeriflutter/cover-detail.png');" data-title="Aeriflutter" data-subTitle="Pneumatic Sculpture x TPU Heat-Sealing" data-astro-prefetch aria-label="Aeriflutter" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/aeriflutter" class="project" style="--image: url('/images/projects/aeriflutter/cover-detail.png');" data-title="Aeriflutter" data-subTitle="An inflatable sculpture that moves like a speculative plant." data-astro-prefetch aria-label="Aeriflutter" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -470,7 +515,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/threads-of-light-and-shadow" class="project" style="--image: url('/images/projects/threads-of-light-and-shadow/cover.webp');" data-title="Threads of Light and Shadow" data-subTitle="P5js x 3D Ink" data-astro-prefetch aria-label="Threads of Light and Shadow" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/threads-of-light-and-shadow" class="project" style="--image: url('/images/projects/threads-of-light-and-shadow/cover.webp');" data-title="Threads of Light and Shadow" data-subTitle="Turning fleeting light and shadow into a digitally woven textile." data-astro-prefetch aria-label="Threads of Light and Shadow" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -515,7 +560,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/point-based-stylization" class="project" style="--image: url('/images/projects/point-based-stylization/cover-2.webp');" data-title="Point-Based Stylization" data-subTitle="GLSL X Point Cloud" data-astro-prefetch aria-label="Point-Based Stylization" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/point-based-stylization" class="project" style="--image: url('/images/projects/point-based-stylization/cover-2.webp');" data-title="Point-Based Stylization" data-subTitle="A sketch-based tool for art-directing point-cloud styles." data-astro-prefetch aria-label="Point-Based Stylization" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -560,7 +605,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/the-back-of-rug" class="project" style="--image: url('/images/projects/the-back-of-rug/cover.webp');" data-title="The Back of Rug" data-subTitle="P5js x Generative Art" data-astro-prefetch aria-label="The Back of Rug" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/the-back-of-rug" class="project" style="--image: url('/images/projects/the-back-of-rug/cover.webp');" data-title="The Back of Rug" data-subTitle="Generative textures inspired by the hidden back of a rug." data-astro-prefetch aria-label="The Back of Rug" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -650,7 +695,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/still-alife" class="project" style="--image: url('/images/projects/still-alife/cover.webp');" data-title="Still A-life" data-subTitle="GLSL x Pointillism" data-astro-prefetch aria-label="Still A-life" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/still-alife" class="project" style="--image: url('/images/projects/still-alife/cover.webp');" data-title="Still A-life" data-subTitle="A digital still life rendered in moving pointillist dots." data-astro-prefetch aria-label="Still A-life" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -695,7 +740,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/snowflake-gh" class="project" style="--image: url('/images/projects/snowflake-gh/cover.webp');" data-title="Snowflake Designer" data-subTitle="Cellular Automata x Marching Triangles" data-astro-prefetch aria-label="Snowflake Designer" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/snowflake-gh" class="project" style="--image: url('/images/projects/snowflake-gh/cover.webp');" data-title="Snowflake Designer" data-subTitle="Growing virtual snowflakes through cellular automata." data-astro-prefetch aria-label="Snowflake Designer" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -785,7 +830,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/sitll-life" class="project" style="--image: url('/images/projects/sitll-life/cover.webp');" data-title="Sitll Life" data-subTitle="GLSL X Oil Painting" data-astro-prefetch aria-label="Sitll Life" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/sitll-life" class="project" style="--image: url('/images/projects/sitll-life/cover.webp');" data-title="Sitll Life" data-subTitle="Recreating oil-painting light and color with real-time shaders." data-astro-prefetch aria-label="Sitll Life" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -875,7 +920,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/mycelium" class="project" style="--image: url('/images/projects/mycelium/cover.webp');" data-title="When Architecture Knows" data-subTitle="Mycelium X Architecture" data-astro-prefetch aria-label="When Architecture Knows" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/mycelium" class="project" style="--image: url('/images/projects/mycelium/cover.webp');" data-title="When Architecture Knows" data-subTitle="An architectural network that senses, remembers, and shares." data-astro-prefetch aria-label="When Architecture Knows" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -920,7 +965,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/the-drop" class="project" style="--image: url('/images/projects/the-drop/cover.webp');" data-title="The Drop" data-subTitle="Robotic x Printing X Concrete" data-astro-prefetch aria-label="The Drop" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/the-drop" class="project" style="--image: url('/images/projects/the-drop/cover.webp');" data-title="The Drop" data-subTitle="Robotic 3D-printed formwork for casting 800 kilograms of concrete." data-astro-prefetch aria-label="The Drop" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -1010,7 +1055,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/textile-of-sound" class="project" style="--image: url('/images/projects/textile-of-sound/cover.webp');" data-title="Textile of Sound" data-subTitle="Fieldwork X Sound" data-astro-prefetch aria-label="Textile of Sound" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/textile-of-sound" class="project" style="--image: url('/images/projects/textile-of-sound/cover.webp');" data-title="Textile of Sound" data-subTitle="A touchable textile that preserves the images and sounds of a place." data-astro-prefetch aria-label="Textile of Sound" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -1055,7 +1100,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/honeycomb" class="project" style="--image: url('/images/projects/honeycomb/cover.webp');" data-title="Honeycomb" data-subTitle="Honeycomb X Ant Colony Optimization" data-astro-prefetch aria-label="Honeycomb" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/honeycomb" class="project" style="--image: url('/images/projects/honeycomb/cover.webp');" data-title="Honeycomb" data-subTitle="Virtual ants building structures from space-filling forms." data-astro-prefetch aria-label="Honeycomb" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -1100,7 +1145,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/light-and-shadow" class="project" style="--image: url('/images/projects/light-and-shadow/cover.webp');" data-title="Light and Shadow" data-subTitle="Form Finding X Light" data-astro-prefetch aria-label="Light and Shadow" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/light-and-shadow" class="project" style="--image: url('/images/projects/light-and-shadow/cover.webp');" data-title="Light and Shadow" data-subTitle="Finding a writing space through light, form, and negative space." data-astro-prefetch aria-label="Light and Shadow" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -1145,7 +1190,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/form-of-the-sign" class="project" style="--image: url('/images/projects/form-of-the-sign/cover.webp');" data-title="Form of the Sign" data-subTitle="Sign Language X Form Finding" data-astro-prefetch aria-label="Form of the Sign" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/form-of-the-sign" class="project" style="--image: url('/images/projects/form-of-the-sign/cover.webp');" data-title="Form of the Sign" data-subTitle="Turning sign-language gestures into three-dimensional forms." data-astro-prefetch aria-label="Form of the Sign" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -1190,7 +1235,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/construction-toy" class="project" style="--image: url('/images/projects/construction-toy/cover.webp');" data-title="Construction Toy" data-subTitle="Geometry X Toy" data-astro-prefetch aria-label="Construction Toy" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/construction-toy" class="project" style="--image: url('/images/projects/construction-toy/cover.webp');" data-title="Construction Toy" data-subTitle="Building three-dimensional messages with modular Morse code blocks." data-astro-prefetch aria-label="Construction Toy" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
@@ -1325,7 +1370,7 @@ const cover = project.data.cover;
     object-fit: cover;
     object-position: 50% 0%;
   }
-</style> --><a href="/projects/the-thousand-wells" class="project" style="--image: url('/images/projects/the-thousand-wells/cover.webp');" data-title="The Thousand Wells" data-subTitle="Invisible Cities X Speculative Design" data-astro-prefetch aria-label="The Thousand Wells" data-astro-cid-mspuyifq></a>  <!-- ---
+</style> --><a href="/projects/the-thousand-wells" class="project" style="--image: url('/images/projects/the-thousand-wells/cover.webp');" data-title="The Thousand Wells" data-subTitle="An imagined water-powered city told through a mechanical artifact." data-astro-prefetch aria-label="The Thousand Wells" data-astro-cid-mspuyifq></a>  <!-- ---
 // ProjectCard.astro
 import type { CollectionEntry } from "astro:content";
 
